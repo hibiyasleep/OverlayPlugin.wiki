@@ -2,7 +2,7 @@ for full documentation, please go to [RainbowMage's Original Wiki](https://githu
 
 ## Functions
 
-### `OverlayPluginApi.endEncounter()` function
+### `OverlayPluginApi.endEncounter()` Function
 
 *Added on 0.3.3.12; not released yet*
 
