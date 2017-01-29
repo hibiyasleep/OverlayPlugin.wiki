@@ -6,7 +6,8 @@ for full documentation, please go to [RainbowMage's Original Wiki](https://githu
 
 *Added on 0.3.3.12; not released yet*
 
-Ends/splits current encounter, and save it. This invokes `ActGlobals.oFormActMain.EndCombat(true)`.
+Ends/splits current encounter, and save it.
+This invokes `ActGlobals.oFormActMain.EndCombat(true)`.
 
 * Parameters
     * Nothing.
