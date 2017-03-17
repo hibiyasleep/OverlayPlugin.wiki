@@ -15,6 +15,24 @@ This invokes `ActGlobals.oFormActMain.EndCombat(true)`.
 * Returns
     * Nothing.
 
+
+## Events
+
+### onLogLine event
+
+This event occurs when you used in-game echo (`/e message`), and ACT-FFXIV Plugin correctly configured.
+
+More `type`s are planned like 'moveZone'.
+
+```js
+document.addEventListener('onLogLine', function(event) {
+  if(event.detail.isImported) return
+  if(event.detail.type === 'echo') {
+    console.log('You mumbled:', event.detail.message)
+  }
+})
+```
+
 ## Globals
 
 ### ActXiv: Object (Obsolote)
