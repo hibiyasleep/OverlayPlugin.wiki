@@ -4,7 +4,7 @@ for full documentation, please go to [RainbowMage's Original Wiki](https://githu
 
 ### `OverlayPluginApi.endEncounter()` Function
 
-*Added on 0.3.3.12; not released yet*
+*Added on 0.3.3.12*
 
 Ends/splits current encounter, and save it.
 
