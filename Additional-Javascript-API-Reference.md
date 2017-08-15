@@ -20,6 +20,14 @@ This invokes `ActGlobals.oFormActMain.EndCombat(true)`.
 
 ### onLogLine event
 
+*0.3.3.14-, LogParse only*
+
+This event occurs every time when raw logline received from FFXIV_ACT_Plugin.
+
+### onLogLine event (deprecated)
+
+*0.3.3.13-14, MiniParse Only*
+
 This event occurs when you used in-game echo (`/e message`), and ACT-FFXIV Plugin correctly configured.
 
 More `type`s are planned like 'moveZone'.
