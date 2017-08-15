@@ -45,6 +45,6 @@ document.addEventListener('onLogLine', function(event) {
 
 ### ActXiv: Object (Obsolote)
 
-**DO NOT USE THIS: Using global variable is BAD practice.**
+* -0.3.3.13, removed *
 
 Changes with `onOverlayDataUpdate` event's data.
